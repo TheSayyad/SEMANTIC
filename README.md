@@ -55,37 +55,6 @@ This project currently focuses on the front-end and is structured to support sea
 
 ---
 
-## 📸 **Screenshots (Coming Soon)**
-
-If you want, I can generate clean screenshots or even UI mockups for your GitHub page.
-
----
-
-## 🚀 **How to Run**
-
-No installation or server setup is required.
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/YourUsername/Semantic
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd Semantic
-   ```
-
-3. Open any of the HTML files directly in your browser:
-
-   * `Homepage/Homepage.html`
-   * `Contest/contest.html`
-
-That’s it — the project runs entirely on the client side.
-
----
-
 ## 🎓 **About the Project**
 
 This project was developed as part of my **Bachelor’s Final Project in Computer Engineering** at **Semnan University**.
